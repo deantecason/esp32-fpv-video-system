@@ -41,7 +41,7 @@ Experienced users who connect **esp32cam** using USB-UART adapter should enter f
  
 * Clone repository: ```git clone -b release --recursive https://github.com/RomanLut/esp32-cam-fpv```
 
-* Open project: /esp32-cam-fpv-esp32cam/esp32-cam-fpv-esp32cam.code-workspace (or other)
+* Open project: esp32-cam-fpv\air_firmware_esp32cam\esp32-cam-fpv-esp32cam.code-workspace 
 
 * Let PlatformIO install all components
 
